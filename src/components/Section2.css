@@ -1,0 +1,150 @@
+.section-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.tramo-name-section,
+.artefacto-section {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.tramo-name-section h3,
+.artefacto-section h3 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+
+.preview {
+  margin-top: 20px;
+  padding: 15px;
+  background: #e8f4fd;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.preview h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.preview-item {
+  background: white;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1ecf1;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.sections-list {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid #e9ecef;
+}
+
+.sections-list h3 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.section-item {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.2s ease;
+}
+
+.section-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.section-item-info span {
+  font-weight: 500;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.section-item-info strong {
+  color: #667eea;
+}
+
+.delete-button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+  flex-shrink: 0;
+}
+
+.delete-button:hover {
+  background: #c82333;
+}
+
+
+
+.tramo-type-toggle {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #e3f2fd;
+  border-radius: 4px;
+  border: 1px solid #90caf9;
+}
+
+.children-selection {
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 4px;
+  background-color: #fafafa;
+}
+
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.checklist-item:hover {
+  background-color: #f0f0f0;
+}
+
+.no-sections-warning {
+  color: #e65100;
+  font-style: italic;
+}
